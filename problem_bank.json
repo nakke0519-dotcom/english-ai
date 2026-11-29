@@ -233,10 +233,10 @@
   },
   "30": {
     "title": "지문 30: (제목을 입력하세요)",
-    "q1": "1. 지문의 핵심 키워드",
-    "q2": "2. 주제 한 문장 요약",
-    "q3": "3. 글의 흐름 세 문장 요약",
-    "passage": "여기에 30번 영어 지문을 입력하세요.",
+    "q1": "이 글의 핵심 키워드는?",
+    "q2": "이 글의 주제를 한 문장으로 영작해보세요.",
+    "q3": "이 글에서 말하는, 집단주의와 개인주의의 대표적 차이 두 가지는?",
+    "passage": "Values of [[collectivism:집단주의]] can be reflected in many aspects of behavior. Traditional Asian American and Latinx elders, for example, tend to greet one another with the question, “How is your family today?” [[Contrast:대조하다]] this with how most Americans tend to greet each other: “How are you?” The first emphasizes the family (or group) perspective, while the second emphasizes the two individuals speaking to each other. Likewise, [[affective:정서적인]] expressions in therapy can be strongly influenced by the particular orientation one takes. When individuals engage in wrongful behaviors in the United States, they are most likely to experience feelings of guilt. In societies that emphasize collectivism, however, the most [[dominant:지배적인]] affective response to follow a wrongful behavior is shame rather than guilt. The two are related, but are different: guilt is more an individual affect, whereas shame appears to have additional group [[connotations:함축(의미)]] (i.e., it reflects broadly on the family or group).",
     "key_points": ""
   },
   "31": {
