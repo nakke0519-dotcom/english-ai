@@ -781,16 +781,28 @@
   ],
   "31": [
     {
-      "word": "crucial",
-      "meaning": "중요한, 결정적인"
+      "word": "reflect",
+      "meaning": "성찰하다, 반영하다"
     },
     {
-      "word": "perspective",
-      "meaning": "관점, 시각"
+      "word": "orientation",
+      "meaning": "방향, 지향"
     },
     {
-      "word": "emphasize",
-      "meaning": "강조하다"
+      "word": "affective",
+      "meaning": "정서적인"
+    },
+    {
+      "word": "downplay",
+      "meaning": "얕보다, 과소평가하다"
+    },
+    {
+      "word": "autonomy",
+      "meaning": "자율성"
+    },
+    {
+      "word": "punishment",
+      "meaning": "처벌"
     }
   ],
   "32": [
